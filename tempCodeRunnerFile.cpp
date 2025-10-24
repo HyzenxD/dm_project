@@ -1,0 +1,1 @@
+winget install --source winget --exact --id JohnMacFarlane.Pandoc
